@@ -1,5 +1,4 @@
 # merchant-risk-reporting-analytics
-
 # Merchant Operational Risk, Governance & Remediation Analytics
 
 An end-to-end **Operational Risk Reporting & Business Intelligence** portfolio project built with **PostgreSQL, Python, Power BI, and Excel**. Designed for global payment network risk governance workflows, this solution automates tracking across **Operational Risk Events (OREs)**, **Issue Remediation SLAs**, and **PRSA/RCSA Control Assessments**.
@@ -33,14 +32,14 @@ In large-scale merchant payment networks, tracking operational incidents, compli
 ```text
 merchant-risk-reporting-analytics/
 ├── data/
-│   └── processed/                  # Clean analytical CSVs & ML outputs
+│   └── processed/                    # Clean analytical CSVs & ML outputs
 ├── sql/
-│   ├── 01_risk_schema.sql          # Normalized star-schema DDL & indexes
-│   └── 02_kpi_views.sql            # Automated views for SLA aging, Pareto & RCSA
+│   ├── 01_risk_schema.sql            # Normalized star-schema DDL & indexes
+│   └── 02_kpi_views.sql              # Automated views for SLA aging, Pareto & RCSA
 ├── python/
-│   ├── 01_generate_risk_data.ipynb # Data ingestion & operational risk pipeline
+│   ├── 01_generate_risk_data.ipynb   # Data ingestion & operational risk pipeline
 │   └── 02_risk_anomaly_forecast.ipynb # K-Means clustering & 6-month forecast
 ├── powerbi/
 │   └── Merchant_Risk_Governance.pbix # 3-page C-suite Power BI dashboard
-├── screenshots/                    # Dashboard & SQL output previews
+├── screenshots/                      # Dashboard & SQL output previews
 └── README.md
