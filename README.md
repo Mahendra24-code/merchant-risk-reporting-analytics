@@ -1,5 +1,4 @@
-# merchant-risk-reporting-analytics
-# Merchant Operational Risk, Governance & Remediation Analytics
+# Merchant Operational Risk Reporting & Governance Analytics
 
 An end-to-end **Operational Risk Reporting & Business Intelligence** portfolio project built with **PostgreSQL, Python, Power BI, and Excel**. Designed for global payment network risk governance workflows, this solution automates tracking across **Operational Risk Events (OREs)**, **Issue Remediation SLAs**, and **PRSA/RCSA Control Assessments**.
 
