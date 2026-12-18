@@ -1,0 +1,11 @@
+"risk_category","root_cause","incident_count","critical_count","exposure_usd","breach_pct","cumulative_exposure_pct"
+"Settlement & Clearing Delay","Staff Training / Process Gap",205,19,5307120.60,52.68,4.18
+"Settlement & Clearing Delay","Third-Party Processor Failure",195,22,5277368.63,49.74,8.33
+"Settlement & Clearing Delay","API / Gateway Latency",195,22,5208803.47,49.74,12.43
+"Chargeback & Dispute Spike","Manual Reconciliation Error",190,18,5141521.09,52.63,16.48
+"Chargeback & Dispute Spike","API / Gateway Latency",198,21,4992103.69,44.95,20.41
+"Settlement & Clearing Delay","Legacy Rule Threshold Misconfiguration",208,14,4870718.30,51.44,24.24
+"Chargeback & Dispute Spike","Legacy Rule Threshold Misconfiguration",192,18,4777865.15,48.44,28.00
+"Chargeback & Dispute Spike","Incomplete Documentation",179,17,4636256.63,53.63,31.65
+"Chargeback & Dispute Spike","Third-Party Processor Failure",180,14,4446855.33,51.11,35.15
+"Settlement & Clearing Delay","Incomplete Documentation",183,25,4376577.08,49.18,38.60
